@@ -1,0 +1,18 @@
+----Must visit notes of apna college-----
+
+Can also write en in single quote
+
+dont use diff heading for font size
+
+<br/> helps to change line
+
+You can create a list in list
+
+using label and for we can also create that specific id for that so user can also select that by clicking on text 
+
+we use tghe same name in name section in label form because we want to select only one value from taht class 
+
+virat kohli shoed to front end which virat show to backend in the label form concept
+
+class → design    (in form.html)
+name → form data  (in form.html)
